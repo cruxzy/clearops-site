@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="px-6 pt-24 pb-32 md:pt-32 md:pb-40 max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tighter leading-[1.1] mb-8">
+        Clarity for teams.
+      </h1>
+      
+      <p class="text-lg md:text-xl text-neutral-600 leading-relaxed max-w-xl mb-12">
+        We build Notion-powered systems that cut through operational complexity so your team can move faster and smarter.
+      </p>
+      
+      <a 
+        href="/contact" 
+        class="inline-flex items-center gap-2 text-lg font-medium border-b border-black pb-0.5 hover:opacity-60 transition-opacity"
+      >
+        Let’s build together
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <!-- Problem -->
+    <section class="px-6 py-24 md:py-32 border-t border-neutral-200">
+      <div class="max-w-3xl mx-auto">
+        <p class="text-2xl md:text-3xl font-medium tracking-tight leading-snug max-w-2xl">
+          Over 50% of leaders admit they don’t have visibility into their team’s productivity.
+        </p>
+        <p class="mt-8 text-neutral-600 text-lg max-w-xl">
+          Don’t stay in the dark. We bring your projects back into focus.
+        </p>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="px-6 py-24 md:py-32 border-t border-neutral-200">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-sm font-medium tracking-widest uppercase text-neutral-500 mb-16">
+          How it works
+        </h2>
+        
+        <div class="space-y-16 md:space-y-20">
+          <div>
+            <p class="text-sm font-medium text-neutral-500 mb-3">01</p>
+            <h3 class="text-2xl md:text-3xl font-medium tracking-tight mb-4">Discover</h3>
+            <p class="text-neutral-600 text-lg max-w-md">Find the friction.</p>
+          </div>
+          
+          <div>
+            <p class="text-sm font-medium text-neutral-500 mb-3">02</p>
+            <h3 class="text-2xl md:text-3xl font-medium tracking-tight mb-4">Build</h3>
+            <p class="text-neutral-600 text-lg max-w-md">Fix the foundation.</p>
+          </div>
+          
+          <div>
+            <p class="text-sm font-medium text-neutral-500 mb-3">03</p>
+            <h3 class="text-2xl md:text-3xl font-medium tracking-tight mb-4">Launch</h3>
+            <p class="text-neutral-600 text-lg max-w-md">Train & future-proof.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="px-6 py-24 md:py-32 border-t border-neutral-200">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-semibold tracking-tighter mb-8">
+          Ready for clarity?
+        </h2>
+        <a 
+          href="/contact" 
+          class="inline-flex items-center gap-2 text-lg font-medium border-b border-black pb-0.5 hover:opacity-60 transition-opacity"
+        >
+          Start a conversation
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="px-6 py-12 border-t border-neutral-200">
+    <div class="max-w-3xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-sm text-neutral-500">
+      <p>ClearOps</p>
+      <p>Based outside Detroit · Serving teams everywhere</p>
+    </div>
+  </footer>
+</Layout>
