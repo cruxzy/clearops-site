@@ -1,6 +1,6 @@
 # ClearOps
 
-Minimal Astro + Tailwind site for ClearOps — Notion consulting & workflow systems.
+Minimal Astro + Tailwind site for ClearOps — Notion workflow systems.
 
 ## Quick start
 
