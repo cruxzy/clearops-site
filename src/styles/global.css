@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-white text-black;
+    font-family: "Disket Mono", ui-monospace, monospace;
+  }
+
+  ::selection {
+    @apply bg-black text-white;
+  }
+}
